@@ -50,15 +50,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 December 2022 - To: 06 December 2026
+From: 16 December 2022 - To: 07 December 2026
 
-Total Time: 3,609 hrs 28 mins
+Total Time: 3,612 hrs 14 mins
 
-C#                                 1,033 hrs 28 mins     >>>>>>>------------------   28.63 %
-Zig                                609 hrs 13 mins       >>>>---------------------   16.88 %
-Nix                                210 hrs 41 mins       >------------------------   05.84 %
+C#                                 1,033 hrs 28 mins     >>>>>>>------------------   28.61 %
+Zig                                609 hrs 13 mins       >>>>---------------------   16.87 %
+Nix                                211 hrs 42 mins       >------------------------   05.86 %
 Java                               169 hrs 38 mins       >------------------------   04.70 %
-Rust                               153 hrs 5 mins        >------------------------   04.24 %
+Rust                               153 hrs 22 mins       >------------------------   04.25 %
 ```
 
 <!--END_SECTION:waka-->
